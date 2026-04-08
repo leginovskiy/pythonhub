@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Мини-проекты Python</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Изучение Python с нуля</h1>
+<nav>
+<a href="index.html">Главная</a>
+<a href="roadmap.html">Roadmap</a>
+<a href="resources.html">Полезные ресурсы</a>
+<a href="projects.html">Мини-проекты</a>
+</nav>
+</header>
+
+<main>
+
+<section class="projects">
+
+<h1>Мини-проекты для изучения Python</h1>
+
+
+<h2>🔰 Лёгкий уровень</h2>
+
+<div class="project-block">
+
+<h3 onclick="toggleProject(this)">🧮 Калькулятор ▼</h3>
+
+<div class="project-content">
+
+<p><b>Что делает:</b> выполняет базовые математические операции.</p>
+
+<p><b>С чего начать:</b></p>
+<ul>
+<li>Разобраться, что такое переменные и типы данных (int, float)</li>
+<li>Понять, как работает input() и как преобразовать строку в число</li>
+<li>Изучить условные конструкции if / elif / else</li>
+<li>Понять, как работают арифметические операции в Python</li>
+</ul>
+
+<p><b>Как реализовать:</b></p>
+<ul>
+<li>Запросить у пользователя два числа через input()</li>
+<li>Преобразовать их в float</li>
+<li>Запросить знак операции (+, -, *, /)</li>
+<li>С помощью if сравнить введённый знак</li>
+<li>Выполнить соответствующее действие</li>
+<li>Вывести результат через print()</li>
+</ul>
+
+<button class="code-btn" onclick="toggleCode('calc', this)">
+<span>Показать код</span></button>
+<pre id="calc" class="code-block"></pre>
+
+</div>
+</div>
+
+
+<div class="project-block">
+
+<h3 onclick="toggleProject(this)">🔐 Генератор паролей ▼</h3>
+
+<div class="project-content">
+
+<p><b>Что делает:</b> создаёт случайный пароль.</p>
+
+<p><b>С чего начать:</b></p>
+<ul>
+<li>Понять, что такое строки и как с ними работать</li>
+<li>Изучить цикл for и функцию range()</li>
+<li>Разобраться с библиотекой random</li>
+<li>Понять, как объединять строки</li>
+</ul>
+
+<p><b>Как реализовать:</b></p>
+<ul>
+<li>Создать строку со всеми возможными символами</li>
+<li>Создать пустую строку для пароля</li>
+<li>Запустить цикл на нужную длину пароля</li>
+<li>В каждом шаге добавлять случайный символ через random.choice()</li>
+<li>Вывести итоговый пароль</li>
+</ul>
+
+<button class="code-btn" onclick="toggleCode('pass', this)">
+<span>Показать код</span></button>
+<pre id="pass" class="code-block"></pre>
+
+</div>
+</div>
+
+
+<h2>⚙ Средний уровень</h2>
+
+<div class="project-block">
+
+<h3 onclick="toggleProject(this)">📋 To-Do List ▼</h3>
+
+<div class="project-content">
+
+<p><b>Что делает:</b> хранит список задач и управляет ими.</p>
+
+<p><b>С чего начать:</b></p>
+<ul>
+<li>Разобраться, что такое списки и как они работают</li>
+<li>Изучить методы списка (append, remove)</li>
+<li>Понять цикл while и как создавать меню</li>
+<li>Разобраться с вводом данных через input()</li>
+</ul>
+
+<p><b>Как реализовать:</b></p>
+<ul>
+<li>Создать пустой список tasks</li>
+<li>Сделать бесконечный цикл while True</li>
+<li>Вывести меню действий (добавить, показать, выйти)</li>
+<li>Получить выбор пользователя</li>
+<li>Если выбран пункт добавления, то добавить задачу в список</li>
+<li>Если просмотр, то вывести список через цикл for</li>
+<li>Если выход, то завершить программу через break</li>
+</ul>
+
+<button class="code-btn" onclick="toggleCode('todo', this)">
+<span>Показать код</span></button>
+<pre id="todo" class="code-block"></pre>
+
+</div>
+</div>
+
+
+<div class="project-block">
+
+<h3 onclick="toggleProject(this)">❓ Викторина ▼</h3>
+
+<div class="project-content">
+
+<p><b>Что делает:</b> задаёт вопросы и считает правильные ответы.</p>
+
+<p><b>С чего начать:</b></p>
+<ul>
+<li>Понять работу переменных</li>
+<li>Изучить условные операторы</li>
+<li>Разобраться с методами строк (например lower)</li>
+<li>Понять логику проверки данных</li>
+</ul>
+
+<p><b>Как реализовать:</b></p>
+<ul>
+<li>Создать переменную score для подсчёта баллов</li>
+<li>Задать вопрос через input()</li>
+<li>Сравнить ответ пользователя с правильным</li>
+<li>Если ответ совпадает, то увеличить счёт</li>
+<li>В конце вывести результат</li>
+</ul>
+
+<button class="code-btn" onclick="toggleCode('quiz', this)">
+<span>Показать код</span></button>
+<pre id="quiz" class="code-block"></pre>
+
+</div>
+</div>
+
+
+<h2>🚀 Сложный уровень</h2>
+
+<div class="project-block">
+
+<h3 onclick="toggleProject(this)">🐍 Змейка ▼</h3>
+
+<div class="project-content">
+
+<p><b>Что делает:</b> простая игра со змейкой.</p>
+
+<p><b>С чего начать:</b></p>
+<ul>
+<li>Установить библиотеку pygame</li>
+<li>Понять, как создаётся окно программы</li>
+<li>Изучить игровой цикл</li>
+<li>Разобраться с координатами и движением</li>
+</ul>
+
+<p><b>Как реализовать:</b></p>
+<ul>
+<li>Создать окно через pygame.display.set_mode()</li>
+<li>Сделать игровой цикл while</li>
+<li>Обрабатывать события (нажатия клавиш)</li>
+<li>Обновлять координаты змейки</li>
+<li>Очищать экран и рисовать змейку заново</li>
+<li>Обновлять экран через pygame.display.flip()</li>
+</ul>
+
+<button class="code-btn" onclick="toggleCode('snake', this)">
+<span>Показать код</span></button>
+<pre id="snake" class="code-block"></pre>
+
+</div>
+</div>
+
+</section>
+
+</main>
+<!-- кнопка вверх -->
+<button id="topBtn">⬆</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
